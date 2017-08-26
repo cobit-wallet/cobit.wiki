@@ -1,4 +1,4 @@
-As of Nov 2016, the Google Chrome Store only allows publishing new apps for the ChromeOS. Apps that existed before that can still issue updates, but no new apps can be added for Linux/Mac/Windows.
+As of Nov 21st 2016, the Google Chrome Store only allows publishing new apps for the ChromeOS. Apps that existed before that can still issue updates, but no new apps can be added for Linux/Mac/Windows.
 
 If you're using ChromeOS, you can [download Cobit directly from the app store](https://chrome.google.com/webstore/detail/cobit-bitcoin-wallet/ekmoebjckeoclfjejgbiofbcbjdgcahc).
 
