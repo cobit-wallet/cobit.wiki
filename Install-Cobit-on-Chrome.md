@@ -6,3 +6,5 @@ Otherwise, you can load the app into Chrome manually.
 [Download cobit-chrome-extension.zip](#) and extract it.
 Then go to `Tools -> Extension`, check `[✔] Developer mode` on the top right,
 click `Load unpacked extension`, navigate to the extracted directory and click `Okay`.
+
+Download: [**`[APP STORE]`**](#) [**`[MANUAL]`**](#)
