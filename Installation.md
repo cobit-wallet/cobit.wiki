@@ -36,5 +36,18 @@ click `Load unpacked extension`, navigate to the extracted directory and click `
 
     $ git clone https://github.com/cobit-wallet/cobit
     $ npm run apply:cobit
-    $ npm run build:www
-    $ npm start
+    
+    # in-browser interface
+    $ npm run build:www && npm start
+
+    # Android emulator
+    $ npm run start:android
+
+    # iOS emulator
+    $ npm run start:ios
+
+    # nwjs
+    $ npm run start:desktop
+
+    # Chrome
+    $ (cd chrome-app && make) # --> chrome-app/cobit-chrome-extension.zip
