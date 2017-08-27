@@ -2,7 +2,7 @@
 
 [Download from the Google Play Store.](https://play.google.com/store/apps/details?id=com.cobit)
 
-Alternatively, you can download [android-release-unsigned.apk](https://github.com/cobit-wallet/cobit/releases/download/v0.1.0-alpha/android-release-signed.apk) and install it manually.
+Alternatively, you can download [android-release-unsigned.apk](https://github.com/cobit-wallet/cobit/releases/download/v0.1.0-alpha/android-release-unsigned.apk) and install it manually.
 
 ## Chrome app
 
