@@ -1,1 +1,1 @@
-Welcome to the cobit wiki!
+Welcome to the Cobit Bitcoin Wallet wiki!
