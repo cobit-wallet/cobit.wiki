@@ -16,6 +16,12 @@ Download [Cobit-win64.zip](#), extract it and double-click `Cobit.exe` inside th
 
 Note: the initial start-up time might be slow. Be patient.
 
+# NPM
+
+Cross-OS, in-browser interface.
+
+    $ sudo npm install -g cobit && cobit
+
 # Chrome app
 
 As of Nov 21st 2016, the Google Chrome Store allows publishing new apps for the ChromeOS only.
@@ -27,10 +33,6 @@ If not, you can load the app into Chrome manually.
 Download [cobit-chrome-extension.zip](#) and extract it.
 Then open Chrome, go to `Tools -> Extensions`, check `[✔] Developer mode` on the top right,
 click `Load unpacked extension`, navigate to the extracted directory and click `Okay`.
-
-# NPM (in-browser interface)
-
-    $ sudo npm install -g cobit && cobit
 
 # From source
 
