@@ -30,8 +30,7 @@ click `Load unpacked extension`, navigate to the extracted directory and click `
 
 # NPM (in-browser interface)
 
-    $ sudo npm install -g cobit
-    $ cobit
+    $ sudo npm install -g cobit && cobit
 
 # From source
 
