@@ -2,7 +2,7 @@
 
 [Download from the Google Play Store.](https://play.google.com/store/apps/details?id=com.cobit)
 
-Alternatively, you can download `android-release-unsigned.apk` from our [release pages].
+Alternatively, you can download [android-release-unsigned.apk](#) and install it manually.
 
 # Linux
 
@@ -18,22 +18,20 @@ Note: the initial start-up time might be slow. Be patient.
 
 # NPM
 
-Cross-OS, in-browser interface.
+~~Cross-OS~~ Currently Linux only, in-browser interface.
 
     $ sudo npm install -g cobit && cobit
 
 # Chrome app
 
-As of Nov 21st 2016, the Google Chrome Store allows publishing new apps for the ChromeOS only,
-not for Linux/Mac/Windows.
+As of Nov 21st 2016, the Google Chrome Store allows publishing new apps for the ChromeOS only
+(see [here](https://blog.chromium.org/2016/08/from-chrome-apps-to-web.html)).
 
 If you're using ChromeOS, you can [download Cobit directly from the app store](https://chrome.google.com/webstore/detail/cobit-bitcoin-wallet/ekmoebjckeoclfjejgbiofbcbjdgcahc).
 
-If not, you can load the app into Chrome manually:
-
-- Download and extract [cobit-chrome-extension.zip](#).
-- Open Chrome, go to `Tools -> Extensions`, check `[✔] Developer mode` on the top right,
-  click `Load unpacked extension`, navigate to the extracted directory and click `Okay`.
+Otherwise, download and extract [cobit-chrome-extension.zip](#),
+open Chrome, go to `Tools -> Extensions`, check `[✔] Developer mode` on the top right,
+click `Load unpacked extension`, navigate to the extracted directory and click `Okay`.
 
 # From source
 
