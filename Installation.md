@@ -37,7 +37,7 @@ Note: the initial start-up time might be slow. Be patient.
 
 In-browser interface, currently supported on Linux only.
 
-    $ sudo npm install -g cobit && cobit
+    $ npm install -g cobit && cobit
 
 ## iOS and Windows Mobile
 
