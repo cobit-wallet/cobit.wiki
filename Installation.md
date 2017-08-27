@@ -16,9 +16,9 @@ Download [Cobit-win64.zip](#), extract it and double-click `Cobit.exe` inside th
 
 Note: the initial start-up time might be slow. Be patient.
 
-## NPM
+## NPM (in-browser interface)
 
-~~Cross-OS~~ Currently Linux only, in-browser interface.
+~~Cross-platform~~ Currently Linux only.
 
     $ sudo npm install -g cobit && cobit
 
