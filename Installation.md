@@ -35,11 +35,5 @@ click `Load unpacked extension`, navigate to the extracted directory and click `
 
 ## iOS and Windows Mobile
 
-Coming soon! Let us know that you're waiting so we'll hurry it up: [iOS](#), [Windows Mobile](#).
+Coming soon! Let us know that you're waiting so we'll hurry it up: [iOS](https://github.com/cobit-wallet/cobit/issues/2), [Windows Mobile](https://github.com/cobit-wallet/cobit/issues/3).
 
-## From source
-
-    $ git clone https://github.com/cobit-wallet/cobit
-    $ npm run apply:cobit
-    $ npm run build:www
-    $ npm start
