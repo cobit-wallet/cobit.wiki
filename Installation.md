@@ -17,13 +17,13 @@ click `Load unpacked extension`, navigate to the extracted directory and click `
 
 ## Linux
 
-Download [Cobit-linux.zip](https://github.com/cobit-wallet/cobit/releases/download/v0.1.0-alpha/Cobit-linux.zip), extract it and double-click `Cobit Bitcoin Wallet` inside the folder.
+Download [Cobit-linux.zip](https://github.com/cobit-wallet/cobit/releases/download/v0.1.0-alpha/Cobit-linux.zip), extract it and double-click `Cobit Bitcoin Wallet`.
 
 Note: the initial start-up time might be slow. Be patient.
 
 ## Windows
 
-Download [Cobit-win64.zip](https://github.com/cobit-wallet/cobit/releases/download/v0.1.0-alpha/Cobit-win64.zip), extract it and double-click `Cobit.exe` inside the folder.
+Download [Cobit-win64.zip](https://github.com/cobit-wallet/cobit/releases/download/v0.1.0-alpha/Cobit-win64.zip), extract it and double-click `Cobit.exe`.
 
 Note: the initial start-up time might be slow. Be patient.
 
