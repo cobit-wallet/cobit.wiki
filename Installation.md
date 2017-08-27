@@ -24,15 +24,16 @@ Cross-OS, in-browser interface.
 
 # Chrome app
 
-As of Nov 21st 2016, the Google Chrome Store allows publishing new apps for the ChromeOS only.
-Apps that existed before that can still issue updates, but no new apps can be published for Linux/Mac/Windows.
+As of Nov 21st 2016, the Google Chrome Store allows publishing new apps for the ChromeOS only,
+not for Linux/Mac/Windows.
 
 If you're using ChromeOS, you can [download Cobit directly from the app store](https://chrome.google.com/webstore/detail/cobit-bitcoin-wallet/ekmoebjckeoclfjejgbiofbcbjdgcahc).
 
-If not, you can load the app into Chrome manually.
-Download [cobit-chrome-extension.zip](#) and extract it.
-Then open Chrome, go to `Tools -> Extensions`, check `[✔] Developer mode` on the top right,
-click `Load unpacked extension`, navigate to the extracted directory and click `Okay`.
+If not, you can load the app into Chrome manually:
+
+- Download and extract [cobit-chrome-extension.zip](#).
+- Open Chrome, go to `Tools -> Extensions`, check `[✔] Developer mode` on the top right,
+  click `Load unpacked extension`, navigate to the extracted directory and click `Okay`.
 
 # From source
 
