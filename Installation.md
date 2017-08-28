@@ -27,18 +27,12 @@ Download [Cobit-win64.zip](https://github.com/cobit-wallet/cobit/releases/downlo
 
 Note: the initial start-up time might be slow. Be patient.
 
-## Mac
-
-Download and open [Cobit-macos.dmg](https://github.com/cobit-wallet/cobit/releases/download/v0.1.0-alpha/Cobit-macos.dmg).
-
-Note: the initial start-up time might be slow. Be patient.
-
 ## NPM
 
 In-browser interface, currently supported on Linux only.
 
     $ npm install -g cobit && cobit
 
-## iOS and Windows Mobile
+## iOS, Mac and Windows Mobile
 
-Coming soon! Let us know that you're waiting so we'll hurry it up: [iOS](https://github.com/cobit-wallet/cobit/issues/2), [Windows Mobile](https://github.com/cobit-wallet/cobit/issues/3).
+Coming soon! Let us know that you're waiting so we'll hurry it up: [iOS](https://github.com/cobit-wallet/cobit/issues/2), [Mac](https://github.com/cobit-wallet/cobit/issues/4), [Windows Mobile](https://github.com/cobit-wallet/cobit/issues/3).
