@@ -5,7 +5,7 @@ to reduce non-determinism in the build process and support reproducible builds.
 
 We're currently able to achieve reproducible builds on Ubuntu 16.04 systems running NodeJS 6.11.2. (*@todo gitian?*)
 
-## Code Review
+## Code Review & Cross-Signing
 
 The Cobit Developers publish independent code reviews that attest to the integrity of the codebase and verify the  expected shasums for the distribution files. The audits are available here:
 
