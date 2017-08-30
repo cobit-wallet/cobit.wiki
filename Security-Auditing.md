@@ -7,7 +7,7 @@ We're currently able to achieve reproducible builds on Ubuntu 16.04 systems runn
 
 ## Code Review & Cross-Signing
 
-The Cobit Developers publish independent code reviews that attest to the integrity of the codebase and verify the  expected shasums for the distribution files. The audits can be found at:
+The Cobit Developers publish independent code reviews that attest to the integrity of the codebase and verify the  expected shasums of the distribution files. The audits can be found at:
 
 - [Nadav Ivgi (@shesek)](#)
 - [Assaf Bahat (@assafbahat)](#)
