@@ -11,9 +11,12 @@ As of Nov 21st 2016, the Google Chrome Store only allows publishing new apps for
 
 If you're using ChromeOS, you can [download Cobit directly from the Google Chrome Store](https://chrome.google.com/webstore/detail/cobit-bitcoin-wallet/ekmoebjckeoclfjejgbiofbcbjdgcahc).
 
-Otherwise, download and extract [cobit-chrome-extension.zip](https://github.com/cobit-wallet/cobit/releases/download/v0.1.0-alpha/cobit-chrome-extension.zip),
+Otherwise, download *and extract* [cobit-chrome-extension.zip](https://github.com/cobit-wallet/cobit/releases/download/v0.1.0-alpha/cobit-chrome-extension.zip),
 open Chrome, go to `Tools -> Extensions`, check `[✔] Developer mode` on the top right,
 click `Load unpacked extension`, navigate to the extracted directory and click `Okay`.
+
+If you're upgrading from a previous version: replace the files in the previous directory, go to `Tools -> Extensions` and click `Reload` under Cobit
+(loading the extension from a separate location will have separate storage and wallets).
 
 ## Linux
 
