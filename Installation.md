@@ -3,6 +3,17 @@
 [Download from the Google Play Store.](https://play.google.com/store/apps/details?id=com.cobit)
 
 Alternatively, you can download [android-release-unsigned.apk](https://github.com/cobit-wallet/cobit/releases/download/v0.1.0-alpha/android-release-unsigned.apk) and install it manually.
+## Linux
+
+Download [Cobit-linux.zip](https://github.com/cobit-wallet/cobit/releases/download/v0.1.0-alpha/Cobit-linux.zip), extract it and double-click `Cobit Bitcoin Wallet`.
+
+Note: the initial start-up time might be slow. Be patient.
+
+## Windows
+
+Download [Cobit-win64.zip](https://github.com/cobit-wallet/cobit/releases/download/v0.1.0-alpha/Cobit-win64.zip), extract it and double-click `Cobit.exe`.
+
+Note: the initial start-up time might be slow. Be patient.
 
 ## Chrome app
 
@@ -15,20 +26,8 @@ Otherwise, download *and extract* [cobit-chrome-extension.zip](https://github.co
 open Chrome, go to `Tools -> Extensions`, check `[✔] Developer mode` on the top right,
 click `Load unpacked extension`, navigate to the extracted directory and click `Okay`.
 
-If you're upgrading from a previous version: replace the files in the previous directory, go to `Tools -> Extensions` and click `Reload` under Cobit
-(loading the extension from a different location will result in separate storage and wallets).
-
-## Linux
-
-Download [Cobit-linux.zip](https://github.com/cobit-wallet/cobit/releases/download/v0.1.0-alpha/Cobit-linux.zip), extract it and double-click `Cobit Bitcoin Wallet`.
-
-Note: the initial start-up time might be slow. Be patient.
-
-## Windows
-
-Download [Cobit-win64.zip](https://github.com/cobit-wallet/cobit/releases/download/v0.1.0-alpha/Cobit-win64.zip), extract it and double-click `Cobit.exe`.
-
-Note: the initial start-up time might be slow. Be patient.
+If you're upgrading from a previous version: replace the files in the previous directory, go to `Tools -> Extensions` and click `Reload` under Cobit.
+Loading the extension from a different location will result in separate storage and wallets.
 
 ## NPM
 
