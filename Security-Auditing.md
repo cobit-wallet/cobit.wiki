@@ -10,9 +10,9 @@ We're currently able to achieve reproducible builds on Ubuntu 16.04 systems runn
 The Cobit Developers publish independent code reviews that attest to the integrity of the codebase and verify the  expected shasums for the distribution files. The audits can be found at:
 
 - [Nadav Ivgi (@shesek)](#)
-- [Assaf Bahat (@assafbahat](#)
+- [Assaf Bahat (@assafbahat)](#)
 - [Udi Wertheimer (@udiWertheimer)](#)
 - [Saul Kredi (@tbdtbdtbd)](#)
 
-*Note on iOS and Mac builds:* @udiWertheimer is the only auditor currently able to build the iOS and Mac distribution files.
+*Note on iOS and Mac builds:* [@udiWertheimer](https://github.com/udiWertheimer) is the only auditor currently able to build the iOS and Mac distribution files.
 These files are not cross-signed by the other auditors.
