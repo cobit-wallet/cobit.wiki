@@ -1,4 +1,4 @@
-The Cobit Developers cross-sign deterministic builds to help verify the integrity of the download distribution files.
+The Cobit Developers cross-sign deterministic builds to help verify the integrity of the download files.
 See the [security auditing page](https://github.com/cobit-wallet/cobit/wiki/Security-Auditing) for more information.
 
 ## Android
