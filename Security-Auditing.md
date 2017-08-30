@@ -1,7 +1,7 @@
 ## Reproducible Builds
 
 Cobit [is patched](https://github.com/cobit-wallet/cobit/commit/3197cf25a617b1fc872fa8f1a18cbf8237c321ce)
-to reduce non-determinism in the build process and make reproducible builds.
+to reduce non-determinism in the build process and enable making reproducible builds.
 
 We're currently able to achieve reproducible builds on Ubuntu 16.04 systems running NodeJS 6.11.2. (*@todo gitian?*)
 
