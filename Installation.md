@@ -6,6 +6,7 @@ See the [security auditing page](https://github.com/cobit-wallet/cobit/wiki/Secu
 [Download from the Google Play Store.](https://play.google.com/store/apps/details?id=com.cobit)
 
 Alternatively, you can download [android-release-unsigned.apk](https://github.com/cobit-wallet/cobit/releases/download/v0.1.0-alpha/android-release-unsigned.apk) and install it manually.
+
 ## Linux
 
 Download [Cobit-linux.zip](https://github.com/cobit-wallet/cobit/releases/download/v0.1.0-alpha/Cobit-linux.zip), extract it and double-click `Cobit Bitcoin Wallet`.
