@@ -16,7 +16,7 @@ open Chrome, go to `Tools -> Extensions`, check `[✔] Developer mode` on the to
 click `Load unpacked extension`, navigate to the extracted directory and click `Okay`.
 
 If you're upgrading from a previous version: replace the files in the previous directory, go to `Tools -> Extensions` and click `Reload` under Cobit
-(loading the extension from a separate location will result in separate storage and wallets).
+(loading the extension from a different location will result in separate storage and wallets).
 
 ## Linux
 
