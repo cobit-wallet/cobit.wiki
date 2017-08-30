@@ -1,3 +1,6 @@
+The Cobit Developers cross-sign deterministic builds to help verify the integrity of the download distribution files.
+See the [security auditing page](https://github.com/cobit-wallet/cobit/wiki/Security-Auditing) for more information.
+
 ## Android
 
 [Download from the Google Play Store.](https://play.google.com/store/apps/details?id=com.cobit)
