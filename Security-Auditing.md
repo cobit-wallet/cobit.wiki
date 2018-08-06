@@ -12,7 +12,7 @@ The Cobit Developers publish independent code reviews that attest to the integri
 - [Nadav Ivgi (@shesek)](#)
 - [Assaf Bahat (@assafbahat)](#)
 - [Udi Wertheimer (@udiWertheimer)](#)
-- [Saul Kredi (@sha-265)](#)
+- [@sha-265](#)
 
 *Note on iOS and Mac builds:* [@udiWertheimer](https://github.com/udiWertheimer) is the only auditor currently able to build the iOS and Mac distribution files.
 These files are not cross-signed by the other auditors.
